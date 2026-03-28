@@ -1,15 +1,16 @@
-# "Node.js Tutorial - How to Build a Web Server"
+# "202603_AWP_AssignmentpartA 202334284 김혜연"
 
-✅ [Check out my YouTube Channel with all of my tutorials](https://www.youtube.com/DaveGrayTeachesCode).
+**Task Performance Chart:**
 
-**Description:**
+Clone this code v
 
-This repository shares the code applied during the Youtube tutorial. The tutorial is part of a [Node.js for Beginners Playlist](https://www.youtube.com/playlist?list=PL0Zuz27SZ-6PFkIxaJ6Xx_X46avTM1aYw) on my channel.  
+Run it in Visual Studio Code (or any other tool) v
 
-[YouTube Tutorial](https://youtu.be/3ZAKY-CDKog) for this repository.
+Add a statement somewhere in the cloned code ‘console.log(“YOUR_NAME”);’ v
 
-I suggest completing my [8 hour JavaScript course tutorial video](https://youtu.be/EfAl9bwzVZk) if you are new to Javascript.
+Understand the code v
 
-### Academic Honesty
+Take screenshots of it running v
 
-**DO NOT COPY FOR AN ASSIGNMENT** - Avoid plagiargism and adhere to the spirit of this [Academic Honesty Policy](https://www.freecodecamp.org/news/academic-honesty-policy/).
+**Reference**
+https://github.com/gitdagray/nodejs_web_server
